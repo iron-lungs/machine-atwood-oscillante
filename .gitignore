@@ -1,0 +1,14 @@
+# MATLAB : sauvegardes automatiques et caches
+*.asv
+*.m~
+*.autosave
+slprj/
+
+# Systèmes d'exploitation
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+# Fins de ligne normalisées
+* text=auto
+
+# Fichiers MATLAB : UTF-8 dans le dépôt (accents lisibles sur GitHub),
+# Windows-1252 sur le disque (encodage attendu par MATLAB R2017a sous Windows)
+*.m text working-tree-encoding=CP1252
+
+# Binaires
+*.png binary
+*.gif binary
+*.pdf binary
